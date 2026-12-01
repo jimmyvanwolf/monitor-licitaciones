@@ -2794,5 +2794,17 @@
   "num": "SH/LPE/062/2026",
   "concepto": "Gastos de orden social y cultural",
   "puntaje": 35
+ },
+ "275940": {
+  "visto": "2026-12-01",
+  "num": "CONALEP/LP/01/2026",
+  "concepto": "Servicios de apoyo administrativo, traducción, fotocopiado e impresión",
+  "puntaje": 43
+ },
+ "275939": {
+  "visto": "2026-12-01",
+  "num": "CA-OM-122-2026",
+  "concepto": "Servicios de capacitación",
+  "puntaje": 63
  }
 }
