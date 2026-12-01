@@ -2776,5 +2776,23 @@
   "num": "UTCJ-LP-001-2026",
   "concepto": "Material impreso e información digital",
   "puntaje": 63
+ },
+ "275907": {
+  "visto": "2026-11-30",
+  "num": "IMPE-LP-07-2027",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
+ },
+ "275892": {
+  "visto": "2026-11-30",
+  "num": "DIF/3787/2026",
+  "concepto": "Gastos de orden social y cultural",
+  "puntaje": 15
+ },
+ "275901": {
+  "visto": "2026-11-30",
+  "num": "SH/LPE/062/2026",
+  "concepto": "Gastos de orden social y cultural",
+  "puntaje": 35
  }
 }
