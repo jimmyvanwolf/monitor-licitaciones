@@ -2806,5 +2806,23 @@
   "num": "CA-OM-122-2026",
   "concepto": "Servicios de capacitación",
   "puntaje": 63
+ },
+ "276073": {
+  "visto": "2026-12-04",
+  "num": "SSCH-LP-01/2027",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
+ },
+ "276080": {
+  "visto": "2026-12-04",
+  "num": "IMPE-LP-06-2027",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
+ },
+ "276078": {
+  "visto": "2026-12-04",
+  "num": "AD-076/2026",
+  "concepto": "Gastos de orden social y cultural",
+  "puntaje": 15
  }
 }
