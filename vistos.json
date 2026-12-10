@@ -2842,5 +2842,29 @@
   "num": "IMPE-LP-08-2027",
   "concepto": "Servicios profesionales, científicos y técnicos integrales",
   "puntaje": 55
+ },
+ "276221": {
+  "visto": "2026-12-09",
+  "num": "1/1",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276225": {
+  "visto": "2026-12-09",
+  "num": "1/2",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276226": {
+  "visto": "2026-12-09",
+  "num": "1/4",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276231": {
+  "visto": "2026-12-09",
+  "num": "SH/LPE/070/2026",
+  "concepto": "Gastos de orden social y cultural",
+  "puntaje": 43
  }
 }
