@@ -2890,5 +2890,17 @@
   "num": "PCE-LPP-008-2027",
   "concepto": "Servicios profesionales, científicos y técnicos integrales",
   "puntaje": 55
+ },
+ "276452": {
+  "visto": "2026-12-17",
+  "num": "PCE-DIIS-AD-2026-30",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276453": {
+  "visto": "2026-12-17",
+  "num": "PCE-DIIS-AD-2027-01",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
  }
 }
