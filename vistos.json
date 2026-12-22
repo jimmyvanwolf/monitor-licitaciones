@@ -2914,5 +2914,29 @@
   "num": "SH-LPE-076-2026",
   "concepto": "Gastos de orden social y cultural",
   "puntaje": 35
+ },
+ "276604": {
+  "visto": "2026-12-22",
+  "num": "CA-OM-127-2026",
+  "concepto": "Servicios de acceso de Internet, redes y procesamiento de información",
+  "puntaje": 55
+ },
+ "276603": {
+  "visto": "2026-12-22",
+  "num": "CA-OM-132-2026",
+  "concepto": "Materiales y útiles de impresión y reproducción; Servicios de apoyo administrativo, traducción, fotocopiado e impresión",
+  "puntaje": 28
+ },
+ "276577": {
+  "visto": "2026-12-22",
+  "num": "CA-OM-140-2026",
+  "concepto": "Servicios de apoyo administrativo, traducción, fotocopiado e impresión",
+  "puntaje": 43
+ },
+ "276597": {
+  "visto": "2026-12-22",
+  "num": "CA-OM-135-2026",
+  "concepto": "Servicios de apoyo administrativo, traducción, fotocopiado e impresión",
+  "puntaje": 43
  }
 }
