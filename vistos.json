@@ -2944,5 +2944,17 @@
   "num": "SH/LPE/077/2026",
   "concepto": "Gastos de orden social y cultural",
   "puntaje": 35
+ },
+ "276616": {
+  "visto": "2026-12-23",
+  "num": "PCE-LPP-003-2027-BIS",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
+ },
+ "276613": {
+  "visto": "2026-12-23",
+  "num": "PCE-LPP-002-2027-BIS",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
  }
 }
