@@ -2992,5 +2992,53 @@
   "num": "AD-DO-AR-CT-2026-55",
   "concepto": "Gastos de orden social y cultural",
   "puntaje": 15
+ },
+ "276823": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-07",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276820": {
+  "visto": "2026-12-30",
+  "num": "SSCH-LP-03/2027",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 55
+ },
+ "276821": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-05",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276832": {
+  "visto": "2026-12-30",
+  "num": "AD-DO-PS-2026-57",
+  "concepto": "Gastos de orden social y cultural",
+  "puntaje": 15
+ },
+ "276813": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-02",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276822": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-06",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276816": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-04",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
+ },
+ "276815": {
+  "visto": "2026-12-30",
+  "num": "PCE-DIIS-AD-2027-03",
+  "concepto": "Servicios profesionales, científicos y técnicos integrales",
+  "puntaje": 35
  }
 }
